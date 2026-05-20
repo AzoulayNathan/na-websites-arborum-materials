@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+
+    --background: 40 33% 96%;
+    --foreground: 20 8% 8%;
+    --card: 40 33% 96%;
+    --card-foreground: 20 8% 8%;
+    --popover: 40 33% 96%;
+    --popover-foreground: 20 8% 8%;
+    --primary: 30 35% 54%;
+    --primary-foreground: 40 33% 96%;
+    --secondary: 37 30% 92%;
+    --secondary-foreground: 20 8% 8%;
+    --muted: 37 25% 90%;
+    --muted-foreground: 20 8% 30%;
+    --accent: 100 10% 44%;
+    --accent-foreground: 40 33% 96%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 37 20% 84%;
+    --input: 37 20% 84%;
+    --ring: 30 35% 54%;
+    --chart-1: 30 35% 54%;
+    --chart-2: 100 10% 44%;
+    --chart-3: 20 30% 19%;
+    --chart-4: 37 37% 60%;
+    --chart-5: 100 14% 67%;
+    --radius: 0.25rem;
+
+    --bark: 20 8% 8%;
+    --clay: 30 35% 54%;
+    --limestone: 37 30% 92%;
+    --oak: 37 37% 60%;
+    --moss: 100 10% 44%;
+    --paper: 40 33% 96%;
+    --umber: 20 30% 19%;
+    --sage: 100 14% 67%;
+
+    --sidebar-background: 40 33% 96%;
+    --sidebar-foreground: 20 8% 8%;
+    --sidebar-primary: 30 35% 54%;
+    --sidebar-primary-foreground: 40 33% 96%;
+    --sidebar-accent: 37 30% 92%;
+    --sidebar-accent-foreground: 20 8% 8%;
+    --sidebar-border: 37 20% 84%;
+    --sidebar-ring: 30 35% 54%;
+  }
+
+  .dark {
+    --background: 20 8% 8%;
+    --foreground: 40 33% 96%;
+    --card: 20 30% 12%;
+    --card-foreground: 40 33% 96%;
+    --popover: 20 30% 12%;
+    --popover-foreground: 40 33% 96%;
+    --primary: 30 35% 54%;
+    --primary-foreground: 20 8% 8%;
+    --secondary: 20 15% 16%;
+    --secondary-foreground: 40 33% 96%;
+    --muted: 20 15% 16%;
+    --muted-foreground: 37 20% 65%;
+    --accent: 100 14% 67%;
+    --accent-foreground: 20 8% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 15% 20%;
+    --input: 20 15% 20%;
+    --ring: 30 35% 54%;
+
+    --sidebar-background: 20 8% 8%;
+    --sidebar-foreground: 40 33% 96%;
+    --sidebar-primary: 30 35% 54%;
+    --sidebar-primary-foreground: 20 8% 8%;
+    --sidebar-accent: 20 15% 16%;
+    --sidebar-accent-foreground: 40 33% 96%;
+    --sidebar-border: 20 15% 20%;
+    --sidebar-ring: 30 35% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--limestone));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--clay));
+  border-radius: 3px;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: hsl(var(--clay) / 0.3);
+  color: hsl(var(--bark));
+}
